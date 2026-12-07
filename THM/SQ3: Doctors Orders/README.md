@@ -49,7 +49,7 @@ Logging in as `RidgeRunner_84` (Ben Dit), we check the messages and find a conve
 *   **Called AE Title:** `CCPACS7QK2XM4RT9`
 *   **Calling AE Title:** `HAYWRD_XR1`
 
-*(Note: The character `Q` in `CCPACS7QK2XM4RT9` is easily confused with `0`, but `echoscu` verifies it is indeed a `Q`).*
+
 
 ---
 
