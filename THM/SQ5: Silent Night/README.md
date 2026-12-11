@@ -100,7 +100,7 @@ The output of the script is the fully reconstructed flag:
 DEPOT_SESSION: CC7F-4E2A-91D3; VERSION.dll no offset 0x64000
 TLS stream 84; fatoração de Fermat: 0 incrementos
 Manifesto: 2.3 rc4 depot token
-Prova reconstruída: THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
+Prova reconstruída: THM{Th3_--------------------------------_Ar0unD}
 ```
 
 ---
