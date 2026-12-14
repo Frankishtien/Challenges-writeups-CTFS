@@ -10,7 +10,7 @@
 
 ---
 
-## 📖 Executive Summary
+##  Executive Summary
 The target is a nested Docker environment simulating a telemetry pipeline (`drop -> collector -> builder`) and a downstream gate/orchestrator infrastructure. The room heavily uses **port/role scrambling** and **decoys** (honeypots). The attack chain:
 1. **Portal SSTI** (Jinja2) → RCE in Portal container → Flag 1.
 2. **YAML Deserialization** in Builder via FTP upload → RCE as root in Builder → Flag 2.
@@ -33,7 +33,7 @@ nmap -Pn -T5 -p- 10.113.142.107
 
 ### Full Nmap Scan Results
 
-```text
+```ruby
 PORT     STATE SERVICE
 21/tcp   open  ftp
 22/tcp   open  ssh
@@ -307,7 +307,7 @@ curl -s http://172.20.0.2:8000/deploy -d 'rm -f /host/etc/cron.d/zrelay /host/op
 
 ---
 
-## 🏁 All 6 Flags Summary
+##  All 6 Flags Summary
 
 | # | Location | Flag |
 |---|---|---|
