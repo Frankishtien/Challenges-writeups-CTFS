@@ -1,7 +1,7 @@
 
 
 
-# TryHackMe: SQ6 – The Matryoshka (Full Writeup)
+# TryHackMe: SQ6 – The Matryoshka 
 
 **Difficulty:** Hard  
 **Category:** Docker Nesting, Web Exploitation, YAML Deserialization, Privilege Escalation  
